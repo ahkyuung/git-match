@@ -1,0 +1,6 @@
+import { TEST_ENV } from '../testEnv.constant'
+
+export const VALID_RAW = {
+  JWT_ACCESS_SECRET: TEST_ENV.JWT_ACCESS_SECRET,
+  TOKEN_ENCRYPTION_KEY: TEST_ENV.TOKEN_ENCRYPTION_KEY,
+}

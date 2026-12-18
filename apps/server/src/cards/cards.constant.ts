@@ -1,0 +1,13 @@
+export const CARD_FEED_CANDIDATE_MAX = 500
+export const CARD_FEED_CANDIDATE_MAX_TOKEN = Symbol('CARD_FEED_CANDIDATE_MAX')
+export const CARD_FEED_LIMIT_MIN = 1
+export const CARD_FEED_LIMIT_MAX = 20
+export const CARD_FEED_LIMIT_DEFAULT = 10
+
+export const COMMON_LANGUAGE_SCORE = 2
+export const COMMON_INTEREST_SCORE = 3
+export const SAME_REGION_SCORE = 1
+
+export const PINNED_ORDER_LAST = Number.MAX_SAFE_INTEGER
+
+export const CARD_FEED_LIMIT_MESSAGE = `limit은 ${CARD_FEED_LIMIT_MIN}~${CARD_FEED_LIMIT_MAX} 사이의 정수여야 합니다`
